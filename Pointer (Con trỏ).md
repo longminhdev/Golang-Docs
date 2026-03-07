@@ -4,7 +4,7 @@
 
 ---
 
-Go hỗ trợ **con trỏ (pointer)** nhưng **không có phép toán trên con trỏ (pointer arithmetic)**. Vì vậy chúng hoạt động **giống như tham chiếu (reference)** hơn là con trỏ trong ngôn ngữ **C**.
+Go hỗ trợ **con trỏ (pointer)** nhưng **không có phép toán trên con trỏ (pointer arithmetic)**. Vì vậy chúng hoạt động **giống như thamzeroptr chiếu (reference)** hơn là con trỏ trong ngôn ngữ **C**.
 
 ---
 
